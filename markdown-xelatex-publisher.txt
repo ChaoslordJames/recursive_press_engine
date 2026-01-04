@@ -1,0 +1,41 @@
+markdown-xelatex-publisher/
+├── README.md
+├── pyproject.toml
+├── config/
+│   └── defaults.yaml
+├── src/
+│   └── markdown_xelatex/
+│       ├── __init__.py
+│       ├── __main__.py
+│       ├── cli.py
+│       ├── core/
+│       │   ├── __init__.py
+│       │   ├── document.py
+│       │   ├── parser.py
+│       │   ├── converter.py
+│       │   ├── template_engine.py
+│       │   ├── builder.py
+│       │   └── validator.py
+│       ├── processors/
+│       │   ├── __init__.py
+│       │   ├── math.py
+│       │   ├── citations.py
+│       │   ├── tables.py
+│       │   ├── figures.py
+│       │   └── crossref.py
+│       ├── templates/
+│       │   ├── __init__.py
+│       │   ├── book.tex
+│       │   ├── article.tex
+│       │   ├── report.tex
+│       │   └── thesis.tex
+│       └── utils/
+│           ├── __init__.py
+│           ├── config.py
+│           ├── errors.py
+│           └── helpers.py
+└── tests/
+    ├── __init__.py
+    ├── test_parser.py
+    ├── test_converter.py
+    └── test_builder.py

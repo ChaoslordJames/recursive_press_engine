@@ -1,0 +1,81 @@
+# Default configuration for Markdown to XeLaTeX Publisher
+
+# General settings
+general:
+  compile: true
+  cleanup: true
+  max_warnings: 50
+  encoding: utf-8
+
+# XeLaTeX settings
+xelatex:
+  engine: xelatex
+  max_passes: 3
+  options:
+    - -shell-escape
+    - -8bit
+    - -interaction=nonstopmode
+    - -halt-on-error
+    - -file-line-error
+
+# Template settings
+templates:
+  default: book
+  directory: templates
+  available:
+    - book
+    - article
+    - report
+    - thesis
+    - letter
+
+# Document defaults
+document:
+  class: book
+  font_size: 12pt
+  paper_size: a4paper
+  main_font: "Libertinus Serif"
+  sans_font: "Libertinus Sans"
+  mono_font: "Libertinus Mono"
+  language: english
+
+# LaTeX packages
+packages:
+  required:
+    - fontspec
+    - polyglossia
+    - amsmath
+    - hyperref
+    - graphicx
+    - xcolor
+    - microtype
+  optional:
+    - booktabs
+    - caption
+    - subcaption
+    - algorithm
+    - algorithmicx
+    - listings
+    - siunitx
+    - cleveref
+
+# Parser settings
+parser:
+  preserve_whitespace: false
+  smart_quotes: true
+  math_engine: latex
+  table_engine: booktabs
+
+# Validation settings
+validation:
+  check_references: true
+  warn_unused_labels: true
+  validate_citations: true
+  check_undefined_commands: true
+
+# Output settings
+output:
+  directory: ./build
+  keep_intermediate: false
+  create_log: true
+  verbose: false
